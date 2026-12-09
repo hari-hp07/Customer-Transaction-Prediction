@@ -84,7 +84,7 @@ To load the pipeline and perform inference on new customer transactions:
 
 import joblib
 import pandas as pd
-
+ 
 # Load the serialized production pipeline
 pipeline = joblib.load('champion_transaction_pipeline.joblib')
 
