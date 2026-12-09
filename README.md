@@ -99,3 +99,4 @@ new_data['prediction'] = predictions
 new_data['transaction_probability'] = probabilities
 ```
 ```
+
