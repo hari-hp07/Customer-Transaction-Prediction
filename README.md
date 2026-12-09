@@ -12,7 +12,7 @@ This repository contains a production-grade, end-to-end machine learning classif
 
 
 ## 🛠️ System Architecture & Pipeline Design
-
+```
 
                      +----------------------------+
                      |     Raw Customer Data      |
