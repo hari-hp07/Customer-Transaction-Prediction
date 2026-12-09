@@ -9,11 +9,11 @@ This repository contains a production-grade, end-to-end machine learning classif
 - **Key Challenge 2**: Severe class imbalance (10.05% positive target class, 89.95% negative).
 - **Solution**: Engineered robust row-wise statistical features (mean, standard deviation, skewness, kurtosis, etc.) inside a leakage-free `scikit-learn` Pipeline framework, evaluated with 5-Fold Stratified Cross-Validation.
 
----
+
 
 ## 🛠️ System Architecture & Pipeline Design
 
-``
+
                      +----------------------------+
                      |     Raw Customer Data      |
                      |    (200,000 x 202 cols)    |
@@ -44,9 +44,7 @@ This repository contains a production-grade, end-to-end machine learning classif
 |  Stratified K-Fold CV &   |                   |   Evaluate Final Champion |
 |   Hyperparameter Search   |                   |    Serialized Pipeline    |
 +---------------------------+                   +---------------------------+
-```
 
----
 
 ## 📊 Model Performance Matrix
 
