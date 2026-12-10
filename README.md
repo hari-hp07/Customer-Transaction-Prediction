@@ -1,6 +1,13 @@
 
 # Bank Customer Transaction Prediction Pipeline
 
+
+## Dataset
+Due to GitHub's file size limits, the dataset (`cust_trans.csv`, 288 MB) is hosted in GitHub Releases:
+* [Download cust_trans.csv](https://github.com/hari-hp07/Customer-Transaction-Prediction/releases/download/DATASET/cust_trans.csv)
+*
+
+
 This repository contains a production-grade, end-to-end machine learning classification pipeline designed to proactively predict whether a bank customer will make a transaction in the future. Dealing with high-dimensional anonymized features (200 variables) and extreme class imbalance (~10% positive class), the project implements custom pipeline-safe transformers, stratified validation, and automated threshold optimization.
 
 ## 📌 Project Overview & Objectives
